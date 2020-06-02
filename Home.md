@@ -9,4 +9,4 @@ Welcome to the Lestat wiki!
 
 ## Using the tool
 [For pentesters](https://github.com/astar-security/Lestat/wiki/ForPentesters)  
-[For Sys admins](https://github.com/astar-security/Lestat/wiki/ForSysAdmin   
+[For Sys admins](https://github.com/astar-security/Lestat/wiki/ForSysAdmin)   
