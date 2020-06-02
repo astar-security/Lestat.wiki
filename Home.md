@@ -6,3 +6,7 @@ Welcome to the Lestat wiki!
 [Get the hashes](https://github.com/astar-security/Lestat/wiki/GetTheHash)  
 [Get the domain users info](https://github.com/astar-security/Lestat/wiki/GetUsersInfo)  
 [Get the wordlists](https://github.com/astar-security/Lestat/wiki/GetWordlists) 
+
+## Using the tool
+[For pentesters](https://github.com/astar-security/Lestat/wiki/ForPentesters)  
+[For Sys admins](https://github.com/astar-security/Lestat/wiki/ForSysAdmin   
