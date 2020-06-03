@@ -1,7 +1,56 @@
 # Get the wordlists
 To perform robustness analysis, lestat refers to several wordlists you must download or generate.
 
-## wl_0_top10
+## wl_0_company_name.txt
+Just write the name of your company (lowercase) into a file:
+```
+echo Samsung > wl_0_company_name.txt
+```
+because France is France, you could also put the digits of your Postal ZIP code. Lestat will check substring, so if you put "apple31" in your file, "Apple" password will be caught. 
 
-## wl_haveibeenpwned
+## wl_0_top10.txt
+Is a simple wordlist with the ten most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
+Note that Lestat will check substrings of that wordlist, so `1234` will be caught by `123456789`.
+
+## wl_1_top1000.txt
+Is a simple wordlist with the 1000 most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
+
+## wl_1_company_context_related
+For this one, you need to write words (lowercase) related to the context of your company into a file (words.txt) and we will "mangle" them.  
+For example, if your company is Boeing, you should put at least:
+```
+boeing
+seattle
+chicago
+plane
+777
+747
+```
+etc. etc.  
+Then you have to transform that list to include all the variation: Uppercase, l33tspeak, suffix, prefix, etc.  
+One way to do that is to use `rsmanger`:
+```
+for i in $(cat words.txt); do echo $i | rsmangler -f - >> wl_1_company_context_related; done
+```
+Or with `john-the-ripper`:
+```
+john --wordlist=words.txt --rules --stdout > wl_0_company_context_related
+```
+
+## wl_2_top1M.txt
+Is a simple wordlist with the one million most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
+
+## wl_3_all_common
+Get a large list of common passwords.  
+https://github.com/danielmiessler/SecLists/tree/master/Passwords should help you. You should also user rsmangler/john over them to have the permutations (rockyou wordlist could be a good starting point).  
+The wordlist used by the developer of Lestat is available here: [SOON]
+
+## wl_3_locale_common
+Get a list of common passwords in your language. You should also user rsmangler/john over them to have the permutations.  
+https://github.com/danielmiessler/SecLists/tree/master/Passwords this repository should help you to find good ones.  
+The wordlist (french) used by the developer of Lestat is available here: [SOON]
+
+## wl_haveibeenpwned.txt
+This one is OPTIONAL. it is only needed of you ant to use the `LeakTheWeak` extension.  
 Must be downloaded here: https://downloads.pwnedpasswords.com/passwords/pwned-passwords-ntlm-ordered-by-hash-v5.7z
+
