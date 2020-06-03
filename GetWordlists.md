@@ -15,7 +15,7 @@ Note that Lestat will check substrings of that wordlist, so `1234` will be caugh
 ## wl_1_top1000.txt
 Is a simple wordlist with the 1000 most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
 
-## wl_1_company_context_related
+## wl_1_company_context_related.txt
 For this one, you need to write words (lowercase) related to the context of your company into a file (words.txt) and we will "mangle" them.  
 For example, if your company is Boeing, you should put at least:
 ```
@@ -40,12 +40,12 @@ john --wordlist=words.txt --rules --stdout > wl_0_company_context_related
 ## wl_2_top1M.txt
 Is a simple wordlist with the one million most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
 
-## wl_3_all_common
+## wl_3_all_common.txt
 Get a large list of common passwords.  
 https://github.com/danielmiessler/SecLists/tree/master/Passwords should help you. You should also user rsmangler/john over them to have the permutations (rockyou wordlist could be a good starting point).  
 The wordlist used by the developer of Lestat is available here: [SOON]
 
-## wl_3_locale_common
+## wl_3_locale_common.txt
 Get a list of common passwords in your language. You should also user rsmangler/john over them to have the permutations.  
 https://github.com/danielmiessler/SecLists/tree/master/Passwords this repository should help you to find good ones.  
 The wordlist (french) used by the developer of Lestat is available here: [SOON]
