@@ -56,6 +56,7 @@ https://github.com/danielmiessler/SecLists/tree/master/Passwords this repository
 The wordlist (french) used by the developer of Lestat is available here: [SOON]
 
 ## wl_haveibeenpwned.txt
-This one is OPTIONAL. it is only needed of you ant to use the `LeakTheWeak` extension.  
+This one is OPTIONAL.  
+It is only needed of you ant to use the `LeakTheWeak` extension.  
 Must be downloaded here: https://downloads.pwnedpasswords.com/passwords/pwned-passwords-ntlm-ordered-by-hash-v5.7z
 
