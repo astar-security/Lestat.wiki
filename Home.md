@@ -12,5 +12,5 @@ Welcome to the Lestat wiki!
 [For pentesters](https://github.com/astar-security/Lestat/wiki/ForPentesters)  
 [For Sys admins](https://github.com/astar-security/Lestat/wiki/ForSysAdmin)   
 
-## Make sweet output
+## Making sweet output
 ![](https://bonny.astar.org/example_lestat.png)
