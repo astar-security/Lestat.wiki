@@ -31,7 +31,7 @@ Then, you have to transform that list to include all the variation: Uppercase, l
 One way to do that is to use `rsmanger` or `john --rules`, but we provide our homemade mangler `asmangler`.  
 It's quite a python fork of rsmagnler, but it computes each two words permutation instead of all the permutation (which drastically limit the number of words):
 ```
-python3 asmangler -f words.txt > wl_1_company_context_related
+python3 asmangler -f words.txt > wl_1_company_context_related.txt
 ```
 Here is an extrct of what you will find in the "mangled" result:
 ```
@@ -58,5 +58,9 @@ The wordlist (french) used by the developer of Lestat is available here: [SOON]
 ## wl_haveibeenpwned.txt
 This one is OPTIONAL.  
 It is only needed of you ant to use the `LeakTheWeak` extension.  
-Must be downloaded here: https://downloads.pwnedpasswords.com/passwords/pwned-passwords-ntlm-ordered-by-hash-v5.7z
+Must be downloaded here: https://downloads.pwnedpasswords.com/passwords/pwned-passwords-ntlm-ordered-by-hash-v5.7z  
+Once the wordlist is downloaded and unziped, you need to epurate it to only keep the NTLM hashes. One method is:
+```
+cut -d : -f1 HAVEIBEENPWNED_FILE > wl_haveibeenpwned.txt
+```
 
