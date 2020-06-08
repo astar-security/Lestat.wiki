@@ -27,14 +27,19 @@ plane
 747
 ```
 etc. etc.  
-Then you have to transform that list to include all the variation: Uppercase, l33tspeak, suffix, prefix, etc.  
-One way to do that is to use `rsmanger`:
+Then, you have to transform that list to include all the variation: Uppercase, l33tspeak, suffix, prefix, etc.  
+One way to do that is to use `rsmanger` or `john --rules`, but we provide our homemade mangler `asmangler`.  
+It's quite a python fork of rsmagnler, but it computes each two words permutation instead of all the permutation (which drastically limit the number of words):
 ```
-for i in $(cat words.txt); do echo $i | rsmangler -f - >> wl_1_company_context_related; done
+python3 asmangler -f words.txt > wl_1_company_context_related
 ```
-Or with `john-the-ripper`:
+Here is an extrct of what you will find in the "mangled" result:
 ```
-john --wordlist=words.txt --rules --stdout > wl_0_company_context_related
+BOEINGplane2K19?
+boe1ngsea77le!
+boe7472k13!
+Bo3ingadmin$
+sysP!@NE77?
 ```
 
 ## wl_2_top1M.txt
