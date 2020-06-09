@@ -9,7 +9,7 @@ But if you configured the wordlists, you should use them to help cracking the ha
 ```
 john --format=nt --wordlist=<WORDLIST_FILE> <HASHES_FILE>
 ```
-Simply run this command with every wordlist file that you have. The results are saved automatically saved by john (don't worry).
+Simply run this command with every wordlist file that you have. The results are automatically saved by john (don't worry).
 
 ## Common way
 From [the hashes file you previously got](https://github.com/astar-security/Lestat/wiki/GetTheHash), simply run:  
