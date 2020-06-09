@@ -16,8 +16,8 @@ Note that Lestat will check substrings of that wordlist, so `1234` will be caugh
 Is a simple wordlist with the 1000 most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
 
 ## wl_1_company_context_related.txt
-For this one, you need to write words (lowercase) related to the context of your company into a file (words.txt) and we will "mangle" them.  
-For example, if your company is Boeing, you should put at least:
+For this one, you need to write few words related to the context of your company into a file (words.txt).    
+For example, if your company is Boeing, you could put:
 ```
 boeing
 seattle
@@ -26,14 +26,13 @@ plane
 777
 747
 ```
-etc. etc.  
-Then, you have to transform that list to include all the variation: Uppercase, l33tspeak, suffix, prefix, etc.  
+Then, we will transform that list to include all the variation: Uppercase, l33tspeak, suffix, prefix, combination, etc.  
 One way to do that is to use `rsmanger` or `john --rules`, but we provide our homemade mangler `asmangler`.  
-It's quite a python fork of rsmagnler, but it computes each two words permutation instead of all the permutation (which drastically limit the number of words):
+It's quite a python fork of rsmagnler, but it computes each two words permutation instead of all the permutation (which is quite useless above 3 words). It also produce a more comprehensive list:
 ```
 python3 asmangler -f words.txt > wl_1_company_context_related.txt
 ```
-Here is an extrct of what you will find in the "mangled" result:
+Here is an extract of what you will find in the "mangled" result:
 ```
 BOEINGplane2K19?
 boe1ngsea77le!
