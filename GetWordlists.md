@@ -9,11 +9,13 @@ echo Samsung > wl_0_company_name.txt
 because France is France, you could also put the digits of your Postal ZIP code. Lestat will check substring, so if you put "apple31" in your file, "Apple" password will be caught. 
 
 ## wl_0_top10.txt
-Is a simple wordlist with the ten most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
+Is a simple wordlist with the ten most common passwords.  
+Included here : https://bonny.astar.org/wordlist.zip  
 Note that Lestat will check substrings of that wordlist, so `1234` will be caught by `123456789`.
 
 ## wl_1_top1000.txt
-Is a simple wordlist with the 1000 most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
+Is a simple wordlist with the 1000 most common passwords.  
+Included here : https://bonny.astar.org/wordlist.zip    
 
 ## wl_1_company_context_related.txt
 For this one, you need to write few words related to the context of your company into a file (words.txt).    
@@ -42,17 +44,18 @@ sysP!@NE77?
 ```
 
 ## wl_2_top1M.txt
-Is a simple wordlist with the one million most common passwords, can be found here : https://github.com/astar-security/Lestat/tree/master/wordlists  
+Is a simple wordlist with the one million most common passwords.  
+Included here : https://bonny.astar.org/wordlist.zip    
 
 ## wl_3_all_common.txt
 Get a large list of common passwords.  
 https://github.com/danielmiessler/SecLists/tree/master/Passwords should help you. You should also user rsmangler/john over them to have the permutations (rockyou wordlist could be a good starting point).  
-The wordlist used by the developer of Lestat is available here: [SOON]
+The wordlist used by the developer of Lestat is available here: https://bonny.astar.org/wordlist.zip  
 
 ## wl_3_locale_common.txt
 Get a list of common passwords in your language. You should also user rsmangler/john over them to have the permutations.  
 https://github.com/danielmiessler/SecLists/tree/master/Passwords this repository should help you to find good ones.  
-The wordlist (french) used by the developer of Lestat is available here: [SOON]
+The wordlist (french) used by the developer of Lestat is available here: https://bonny.astar.org/wordlist.zip
 
 ## wl_haveibeenpwned.txt
 This one is OPTIONAL.  
