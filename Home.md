@@ -15,3 +15,6 @@ Welcome to the Lestat wiki!
 
 ## Making sweet output
 ![](https://bonny.astar.org/example_lestat.png)
+
+## Do better
+[Use PassPhrase](https://github.com/astar-security/Lestat/wiki/PassPhrase)   
