@@ -59,7 +59,7 @@ The wordlist (french) used by the developer of Lestat is available here: https:/
 
 ## wl_haveibeenpwned.txt
 This one is OPTIONAL.  
-It is only needed of you ant to use the `LeakTheWeak` extension.  
+It is only needed of you ant to use the `LennieTheLeaker` extension.  
 Must be downloaded here: https://downloads.pwnedpasswords.com/passwords/pwned-passwords-ntlm-ordered-by-hash-v5.7z  
 Once the wordlist is downloaded and unziped, you need to epurate it to only keep the NTLM hashes. One method is:
 ```
