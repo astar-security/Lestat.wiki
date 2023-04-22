@@ -1,5 +1,7 @@
 # Lestat
 
+/!\ WIKI OUT OF DATE /!\
+
 Welcome to the Lestat wiki!
 
 ## Producing the material to feed lestat
